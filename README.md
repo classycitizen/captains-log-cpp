@@ -1,0 +1,7 @@
+# Captain's Log: C++
+
+The daily record of learning C++. Part three, after [Python](https://github.com/classycitizen/captains-log-py) and [Rust](https://github.com/classycitizen/captains-log-rs).
+
+## Log
+
+- **Day 1:** Greeter. Asks for your name and greets you, the same first program as Python and Rust, now in C++. 12-07-2026
